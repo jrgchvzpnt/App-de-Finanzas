@@ -1,0 +1,498 @@
+[00:00:00.998] Server  LOG     ✓ Ready in 679ms
+[00:00:01.527] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:18.031] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-0-47671"}
+[00:00:18.031] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-0-47671"}
+[00:00:18.031] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-0-47671","workerId":"Worker-0-abcb5"}
+[00:00:18.031] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-0-47671","workerId":"Worker-0-abcb5"}
+[00:00:18.031] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-1-f2d2e","workerId":"Worker-0-abcb5"}
+[00:00:18.031] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-1-f2d2e","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-1-f2d2e","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-2-ddb14","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-2-ddb14","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.014285714285714285,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.02857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.04285714285714286,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.05714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.07142857142857142,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.08571428571428572,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.1,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.11428571428571428,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.12857142857142856,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.14285714285714285,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.15714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.17142857142857143,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.2,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.21428571428571427,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.24285714285714285,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.2571428571428571,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.2857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.3,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.32857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.34285714285714286,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.37142857142857144,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.4,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.4142857142857143,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.44285714285714284,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.45714285714285713,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.4857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5285714285714286,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5428571428571428,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5571428571428572,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.5857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6142857142857143,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6285714285714286,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6428571428571429,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6571428571428571,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6714285714285714,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.6857142857142857,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":0.7,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     {"jobId":"Job-0-47671","progress":1,"status":"recognizing text","userJobId":"Job-3-fe45b","workerId":"Worker-0-abcb5"}
+[00:00:18.032] Browser LOG     Texto extraído por OCR: MaPaz Cafeteria
+Carrera 70 4173a-50
+53177843-6 FACTURA
+CLIENTE Aquileo Parra NeFACTURA — A-001
+DOMICILIO — Carrera 70 i1173a-50 FECHA 1/29/2024
+CÓDIGO ARTÍCULO CANTIDAD PRECIO UNITARIO TOTAL
+1 milo 2 $ 6,000 $12,000
+2 huevos 1 $ 5,000 $ 5,000
+3 empanada 2 $ 3,000 $ 6,000
+5 oreo 2 $ 1,500 5 3,000
+6 gatorade 1 $ 4,000 $ 4,000
+7
+8
+9
+10 1
+SUBTOTAL $ 30,000.00
+Paga con $ 50,000.00
+Vueltas $ 20,000.00
+TOTAL FACTURA $ 80,000.00
+
+[00:00:50.090] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:12.830] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:40.346] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-0-47c6e"}
+[00:02:40.346] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-0-47c6e"}
+[00:02:40.346] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-0-47c6e","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-0-47c6e","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-1-b4088","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-1-b4088","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-1-b4088","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-2-8063a","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-2-8063a","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.014285714285714285,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.02857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.04285714285714286,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.05714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.07142857142857142,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.08571428571428572,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.1,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.11428571428571428,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.12857142857142856,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.14285714285714285,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.15714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.17142857142857143,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.2,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.21428571428571427,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.24285714285714285,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.2571428571428571,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.2857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.3,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.32857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.34285714285714286,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.37142857142857144,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.4,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.4142857142857143,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.44285714285714284,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.45714285714285713,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.4857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5285714285714286,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5428571428571428,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5571428571428572,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.5857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6142857142857143,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6285714285714286,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6428571428571429,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6571428571428571,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6714285714285714,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.6857142857142857,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":0.7,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     {"jobId":"Job-0-47c6e","progress":1,"status":"recognizing text","userJobId":"Job-3-9d857","workerId":"Worker-0-e954e"}
+[00:02:40.346] Browser LOG     Texto extraído por OCR: auffalo wo mis
+Ga Br 00
+Ya Trento 70
+ojteto
+1: ete
+sont co omar
+vesro: Brno Done? 11324 COMO
+o "2
+Cito: +
+50032
+viso de Pest: Presarar
+Tree To 0
+asteto 1
+A2Lonerenenemaennenenenocrs
+MES LE EX
+ROL T
+RADA 1
+0 BOAT - T
+Or BOAT 1
+mo LN oo
+stat ET
+“tal EX
+2 ticlos
+sutotal E
+Tota =_
+Dollar 17. tie
+visa y
+Pra MC
+“oa E
+Mataro
+gana E
+alance
+[ALA $
+
+[00:03:26.065] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-4-e9faa"}
+[00:03:26.065] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-4-e9faa"}
+[00:03:26.065] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-4-e9faa","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-4-e9faa","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-5-4e7de","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-5-4e7de","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-5-4e7de","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-6-9b439","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-6-9b439","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.02857142857142857,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.07142857142857142,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.11428571428571428,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.15714285714285714,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.5428571428571428,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.5857142857142857,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.6285714285714286,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":0.6714285714285714,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     {"jobId":"Job-4-e9faa","progress":1,"status":"recognizing text","userJobId":"Job-7-7aeb2","workerId":"Worker-1-d7563"}
+[00:03:26.065] Browser LOG     Texto extraído por OCR: MARIA CHUCHENA JRZ
+ALIMENTOS PROCESADOS JUBILO S.A.
+APJ191022H92
+AV. TOMAS FERNANDEZ No. 7818 Int
+COL. CAMPESTRE CP.32460
+CIUDAD JUAREZ, CHIH
+
+FECHA: 24/02/2021 09:43
+MESERO: Hernandez Cno Jose Juan
+30/1
+CLIENTES: 2 TICKET Q18101:
+2 BUFFET $ 458.00
+SUBTOTAL $ 424.08
+IAS 33.92
+TOTAL $ 458.00
+TOTAL DOLARES $ 24.11
+“PROPINA NO INCLUIDA"
+
+[00:06:02.748] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:06:02.748] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:06:55.160] Server  LOG     ✓ Compiled in 33ms
+[00:08:02.349] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:40.375] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:51.382] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-0-0793e"}
+[00:09:51.382] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-0-0793e"}
+[00:09:51.382] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-0-0793e","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-0-0793e","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-1-7cd48","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-1-7cd48","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-1-7cd48","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-2-041b8","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-2-041b8","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.014285714285714285,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.02857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.04285714285714286,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.05714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.07142857142857142,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.08571428571428572,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.1,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.11428571428571428,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.12857142857142856,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.14285714285714285,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.15714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.17142857142857143,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.2,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.21428571428571427,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.24285714285714285,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.2571428571428571,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.2857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.3,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.32857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.34285714285714286,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.37142857142857144,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.4,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.4142857142857143,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.44285714285714284,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.45714285714285713,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.4857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5285714285714286,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5428571428571428,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5571428571428572,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.5857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6142857142857143,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6285714285714286,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6428571428571429,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6571428571428571,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6714285714285714,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.6857142857142857,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":0.7,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     {"jobId":"Job-0-0793e","progress":1,"status":"recognizing text","userJobId":"Job-3-df833","workerId":"Worker-0-c66e2"}
+[00:09:51.382] Browser LOG     Texto extraído por OCR: MaPaz Cafeteria
+Carrera 70 4173a-50
+53177843-6 FACTURA
+CLIENTE Aquileo Parra NeFACTURA — A-001
+DOMICILIO — Carrera 70 i1173a-50 FECHA 1/29/2024
+CÓDIGO ARTÍCULO CANTIDAD PRECIO UNITARIO TOTAL
+1 milo 2 $ 6,000 $12,000
+2 huevos 1 $ 5,000 $ 5,000
+3 empanada 2 $ 3,000 $ 6,000
+5 oreo 2 $ 1,500 5 3,000
+6 gatorade 1 $ 4,000 $ 4,000
+7
+8
+9
+10 1
+SUBTOTAL $ 30,000.00
+Paga con $ 50,000.00
+Vueltas $ 20,000.00
+TOTAL FACTURA $ 80,000.00
+
+[00:10:38.389] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-4-bb5f7"}
+[00:10:38.389] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-4-bb5f7"}
+[00:10:38.389] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-4-bb5f7","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-4-bb5f7","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-5-2769a","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-5-2769a","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-5-2769a","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-6-b4ca3","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-6-b4ca3","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.014285714285714285,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.04285714285714286,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.05714285714285714,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.08571428571428572,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.1,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.12857142857142856,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.14285714285714285,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.17142857142857143,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.21428571428571427,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.2571428571428571,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.3,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.34285714285714286,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.4,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.44285714285714284,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.4857142857142857,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.5285714285714286,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.5571428571428572,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.5714285714285714,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.6,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.6142857142857143,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.6428571428571429,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.6571428571428571,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":0.6857142857142857,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     {"jobId":"Job-4-bb5f7","progress":1,"status":"recognizing text","userJobId":"Job-7-3e830","workerId":"Worker-1-4da6a"}
+[00:10:38.389] Browser LOG     Texto extraído por OCR: AncereenarI ID
+Visita : htto://mm.heb.com.m
+Asencio e
+
+Grctas por us comentaros
+NA0O-1P-[-ED-coentercebnen. on
+mico CMT, PELOTA
+ARTICULO PUED 1 6.8 678
+ABTICULOS CONDS: 1. Venta subtotal S6D.Z7
+m6 06
+ajuste cts. 00
+esalentaTetel 60.00
+EFECTO 0.0
+Cebio e
+Le Atendio:PRUEBAS
+SUPÉRCIOS INTER MD, SA de CU SIISIZSTT
+NIDALO H2405 COL OBISPADO MONTEREY, NL. .P. GOGO
+NED Ls FUE
+Elvd. Msi WOL-1, Col, Les Funes
+[TO
+Tel. (01 09) 05-020
+Solicite su factura en Servicio al Cliente
+desu sucursal de cor e env. heb.comas
+POR SU SENUAIDO NOSE ACEPTAN DEVOLUCIONES DE
+MEDICAENOS GENERALES Y cOMROLADOS
+TL ESSSÓA MEN SOSTISONE
+TICKET
+INODOOSA 01-22-19. 10:42 201/37/2987
+
+[00:10:50.339] Server  LOG     ✓ Compiled in 31ms
+[00:11:54.023] Browser LOG     {"progress":0,"status":"loading tesseract core","userJobId":"Job-8-36dad"}
+[00:11:54.023] Browser LOG     {"progress":1,"status":"loading tesseract core","userJobId":"Job-8-36dad"}
+[00:11:54.023] Browser LOG     {"progress":0,"status":"initializing tesseract","userJobId":"Job-8-36dad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":1,"status":"initializing tesseract","userJobId":"Job-8-36dad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":0,"status":"loading language traineddata","userJobId":"Job-9-4ccca","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":0.5,"status":"loading language traineddata","userJobId":"Job-9-4ccca","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":1,"status":"loading language traineddata","userJobId":"Job-9-4ccca","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":0,"status":"initializing api","userJobId":"Job-10-a987c","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"progress":1,"status":"initializing api","userJobId":"Job-10-a987c","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.014285714285714285,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.02857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.04285714285714286,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.05714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.07142857142857142,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.08571428571428572,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.1,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.11428571428571428,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.12857142857142856,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.14285714285714285,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.15714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.17142857142857143,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.18571428571428572,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.2,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.21428571428571427,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.22857142857142856,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.24285714285714285,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.2571428571428571,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.2714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.2857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.3,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.3142857142857143,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.32857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.34285714285714286,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.35714285714285715,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.37142857142857144,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.38571428571428573,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.4,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.4142857142857143,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.42857142857142855,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.44285714285714284,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.45714285714285713,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.4714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.4857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5142857142857142,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5285714285714286,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5428571428571428,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5571428571428572,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.5857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6142857142857143,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6285714285714286,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6428571428571429,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6571428571428571,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6714285714285714,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.6857142857142857,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":0.7,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     {"jobId":"Job-8-36dad","progress":1,"status":"recognizing text","userJobId":"Job-11-4d5ad","workerId":"Worker-2-eb331"}
+[00:11:54.023] Browser LOG     Texto extraído por OCR: MaPaz Cafeteria
+Carrera 70 4173a-50
+53177843-6 FACTURA
+CLIENTE Aquileo Parra NeFACTURA — A-001
+DOMICILIO — Carrera 70 i1173a-50 FECHA 1/29/2024
+CÓDIGO ARTÍCULO CANTIDAD PRECIO UNITARIO TOTAL
+1 milo 2 $ 6,000 $12,000
+2 huevos 1 $ 5,000 $ 5,000
+3 empanada 2 $ 3,000 $ 6,000
+5 oreo 2 $ 1,500 5 3,000
+6 gatorade 1 $ 4,000 $ 4,000
+7
+8
+9
+10 1
+SUBTOTAL $ 30,000.00
+Paga con $ 50,000.00
+Vueltas $ 20,000.00
+TOTAL FACTURA $ 80,000.00
+
+[00:11:55.886] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:11:55.886] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:12:14.250] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:44.471] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:09.859] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:14:09.859] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:19.418] Server  LOG     ✓ Compiled in 55ms
+[00:15:19.510] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:15:19.510] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
